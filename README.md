@@ -13,9 +13,13 @@ Site de fotografia que reúne ensaios, memórias e atendimento em uma experiênc
 ![GSAP](https://img.shields.io/badge/GSAP-3-88CE02?style=for-the-badge&logo=greensock&logoColor=111111)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
+[**Ver demo**](https://gmanzattodev.github.io/Mariliamanzattofurlan/) · [**Ver repositório**](https://github.com/gmanzattodev/Mariliamanzattofurlan)
+
 [Sobre](#sobre-o-projeto) · [Recursos](#recursos) · [Executar](#como-executar) · [Estrutura](#organização-do-código)
 
 </div>
+
+<p align="center"><a href="https://gmanzattodev.github.io/Mariliamanzattofurlan/"><img src="./docs/capturas/pedido-revelacao.jpg" width="960" alt="Captura da tela de revelação com um pedido de exemplo de 15 fotos: 12 no formato 10 × 15 cm e três no formato 20 × 30 cm." /></a><br /><sub>Pedido de exemplo com 15 fotos, em dois formatos, pronto para iniciar a conversa pelo WhatsApp.</sub></p>
 
 ---
 
