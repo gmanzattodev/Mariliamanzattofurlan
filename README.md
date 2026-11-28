@@ -27,7 +27,8 @@ Site de fotografia que reúne ensaios, memórias e atendimento em uma experiênc
 
 Uma vitrine digital para o trabalho de **Marília Manzatto Furlan**, com foco em fotografia de gestantes, newborn, bebês e famílias.
 
-Desenvolvi o site do estúdio da minha família para reunir ensaios, galeria e atendimento. Na seção de revelação, o cliente escolhe tamanhos e quantidades, confere o pedido e abre o WhatsApp com a mensagem pronta..
+Desenvolvi o site do estúdio da minha família para reunir ensaios, galeria e atendimento. 
+Na seção de revelação, o cliente escolhe tamanhos e quantidades, confere o pedido e abre o WhatsApp com a mensagem pronta..
 
 > “Fotografia é o meu jeito de ver o mundo.”
 
