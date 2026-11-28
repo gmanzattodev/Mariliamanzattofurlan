@@ -53,6 +53,12 @@ Na seção de revelação, o cliente escolhe tamanhos e quantidades, confere o p
 
 O pedido é mantido no estado do React durante a sessão da página. O fluxo atual prepara a conversa pelo WhatsApp; não inclui pagamento, upload de fotos ou gravação de pedidos em um servidor.
 
+## Como o pedido agrupa fotos por formato
+
+Ao adicionar um formato que já está no pedido, a interface soma a quantidade à linha existente. Cada formato pode ser removido separadamente, e o total é recalculado a partir do estado do React. O WhatsApp recebe uma mensagem montada com os mesmos itens exibidos na tela.
+
+[Ver o componente de revelação](./src/page/Loja/Revelacao.jsx)
+
 ## Tecnologias
 
 | Tecnologia | Uso no projeto |
